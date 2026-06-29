@@ -14,7 +14,7 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-db_models.Base.metadata.create_all(bind=engine)
+db_models.Base.metadata.create_all(bind=engine) // connect and create tables in the db connected
 # @app.get("/")
 # def greet():
 #     return "Hello, World!"
