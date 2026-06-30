@@ -37,7 +37,7 @@ def init_db():
     count=db.query(db_models.Product).count()
     if count==0:    
         for product in products:
-            db.add(db_models.Product(**product.model_dump()))
+            db.add(db_models.Product(**product.model_dump()))  #key-val pairs **, model dump gives in doc form
         db.commit()
 init_db()
 
